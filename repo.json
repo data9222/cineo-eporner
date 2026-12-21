@@ -6,7 +6,7 @@
       "id": "eporner",
       "name": "EPORNER",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/TWOJ_LOGIN/cineo-eporner/main/providers/eporner.py",
+      "url": "url": "https://raw.githubusercontent.com/data9222/cineo-eporner/main/providers/eporner.py",
       "sha256": "1f4e54d5e4ae5c0e83961b29f309142a5cc5905c0660ea14721dbe5a4c5b07c1"
     }
   ]
