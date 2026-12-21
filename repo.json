@@ -5,9 +5,9 @@
     {
       "id": "eporner",
       "name": "EPORNER",
-      "version": 2,
+      "version": 3,
       "url": "https://raw.githubusercontent.com/data9222/cineo-eporner/main/providers/eporner.py",
-      "sha256": "ba96c7288147c81d84960874472c2cf295f7079afb2047c3051567a0776eb1f2"
+      "sha256": "fc6c27e5faac7fe711600bfb18ce7b59a4aaecc13922cc48e23837cb6e5818af"
     }
   ]
 }
